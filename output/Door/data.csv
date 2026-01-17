@@ -1,0 +1,2 @@
+name,rarity,description,Type,Chi,Texture Type,Collision Type,Seed Color,Grow Time,Default Gems Drop,hardness_normal,hardness_pickaxe,splicing,possibilities
+Door,2,These magical doors connect all the worlds in Growtopia. Place one and then use your Wrench on it to set the destination.,Door - Foreground,Earth,Single,No Collision,#9A6B38 #FFD11D,68,0 - 1,5,4,Dirt+Cave Background,"Barn Door:4, Black Pants:4, Crappy Sign:4, Dungeon Door:4, Happy Joy Plaque:4, House Entrance:4, Pointy Sign:4, Rock Background:12, Saloon Doors:4, Screen Door:4, Wooden Background:12"

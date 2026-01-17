@@ -1,0 +1,66 @@
+{
+    "name": "Door",
+    "rarity": "2",
+    "description": "These magical doors connect all the worlds in Growtopia. Place one and then use your Wrench on it to set the destination.",
+    "properties": {
+        "Type": "Door - Foreground",
+        "Chi": "Earth",
+        "Texture Type": "Single",
+        "Collision Type": "No Collision",
+        "Seed Color": "#9A6B38 #FFD11D",
+        "Grow Time": 68,
+        "Default Gems Drop": "0 - 1",
+        "hardness_normal": 5,
+        "hardness_pickaxe": 4
+    },
+    "splicing": [
+        "Dirt",
+        "Cave Background"
+    ],
+    "possibilities": [
+        {
+            "item_name": "Barn Door",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Black Pants",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Crappy Sign",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Dungeon Door",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Happy Joy Plaque",
+            "max_drop": 4
+        },
+        {
+            "item_name": "House Entrance",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Pointy Sign",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Rock Background",
+            "max_drop": 12
+        },
+        {
+            "item_name": "Saloon Doors",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Screen Door",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Wooden Background",
+            "max_drop": 12
+        }
+    ]
+}

@@ -1,0 +1,2 @@
+name,rarity,description,Type,Chi,Texture Type,Collision Type,Seed Color,Grow Time,Default Gems Drop,hardness_normal,hardness_pickaxe,splicing,possibilities
+Window,6,A piece of glass with a frame.,Background Block - Background,Wind,Single,No Collision,#86D7EC #DBE2E3,396,0 - 1,2,2,Glass Pane+Wooden Background,"Air Vent:4, Big Glasses:4, Checker Wallpaper:8, Cyclopean Visor:4, Disco Ball:4, Disguise Glasses:4, Dungeon Door:4, Monocle:4, Porthole:4, Gold-Rimmed Glasses:4, Growbans:4, Window Curtains:4, Wooden Window:8"

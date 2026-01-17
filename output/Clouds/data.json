@@ -1,0 +1,46 @@
+{
+    "name": "Clouds",
+    "rarity": "35",
+    "description": "Believe it or not, you're walking on air!",
+    "properties": {
+        "Type": "Foreground Block - Foreground",
+        "Chi": "Wind",
+        "Texture Type": "8 Directional",
+        "Collision Type": "Full Collision",
+        "Seed Color": "#BBE3E9 #FFFFFF",
+        "Grow Time": 43925,
+        "Default Gems Drop": "0 - 9",
+        "hardness_normal": 4,
+        "hardness_pickaxe": 3
+    },
+    "splicing": [
+        "Cloudstone Block",
+        "Glass Block"
+    ],
+    "possibilities": [
+        {
+            "item_name": "Chicken",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Clouds Background",
+            "max_drop": 8
+        },
+        {
+            "item_name": "Hand Chair",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Parasol",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Pastel Bunny Block",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Puffy Orange Jacket",
+            "max_drop": 4
+        }
+    ]
+}

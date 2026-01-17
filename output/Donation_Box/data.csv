@@ -1,0 +1,2 @@
+name,rarity,description,Type,Chi,Texture Type,Collision Type,Seed Color,Grow Time,Default Gems Drop,hardness_normal,hardness_pickaxe,splicing,possibilities
+Donation Box,65,People can drop gifts into this box for you to pickup later!,Donation Box - Foreground,Earth,Single,Full Collision,#4780AD #FFE221,276575,0 - 17,15,12,Display Box+Pastel Purple Block,Backwards Ballcap:4

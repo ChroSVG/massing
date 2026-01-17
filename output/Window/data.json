@@ -1,0 +1,74 @@
+{
+    "name": "Window",
+    "rarity": "6",
+    "description": "A piece of glass with a frame.",
+    "properties": {
+        "Type": "Background Block - Background",
+        "Chi": "Wind",
+        "Texture Type": "Single",
+        "Collision Type": "No Collision",
+        "Seed Color": "#86D7EC #DBE2E3",
+        "Grow Time": 396,
+        "Default Gems Drop": "0 - 1",
+        "hardness_normal": 2,
+        "hardness_pickaxe": 2
+    },
+    "splicing": [
+        "Glass Pane",
+        "Wooden Background"
+    ],
+    "possibilities": [
+        {
+            "item_name": "Air Vent",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Big Glasses",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Checker Wallpaper",
+            "max_drop": 8
+        },
+        {
+            "item_name": "Cyclopean Visor",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Disco Ball",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Disguise Glasses",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Dungeon Door",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Monocle",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Porthole",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Gold-Rimmed Glasses",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Growbans",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Window Curtains",
+            "max_drop": 4
+        },
+        {
+            "item_name": "Wooden Window",
+            "max_drop": 8
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "name": "Donation Box",
+    "rarity": "65",
+    "description": "People can drop gifts into this box for you to pickup later!",
+    "properties": {
+        "Type": "Donation Box - Foreground",
+        "Chi": "Earth",
+        "Texture Type": "Single",
+        "Collision Type": "Full Collision",
+        "Seed Color": "#4780AD #FFE221",
+        "Grow Time": 276575,
+        "Default Gems Drop": "0 - 17",
+        "hardness_normal": 15,
+        "hardness_pickaxe": 12
+    },
+    "splicing": [
+        "Display Box",
+        "Pastel Purple Block"
+    ],
+    "possibilities": [
+        {
+            "item_name": "Backwards Ballcap",
+            "max_drop": 4
+        }
+    ]
+}

@@ -1,0 +1,2 @@
+name,rarity,description,Type,Chi,Texture Type,Collision Type,Seed Color,Grow Time,Default Gems Drop,hardness_normal,hardness_pickaxe,splicing,possibilities
+Clouds,35,"Believe it or not, you're walking on air!",Foreground Block - Foreground,Wind,8 Directional,Full Collision,#BBE3E9 #FFFFFF,43925,0 - 9,4,3,Cloudstone Block+Glass Block,"Chicken:4, Clouds Background:8, Hand Chair:4, Parasol:4, Pastel Bunny Block:4, Puffy Orange Jacket:4"
